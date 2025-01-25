@@ -12,4 +12,4 @@
 
 Responsible for collecting and preprocessing data gathered from the 6 IMU sensors
 
-![Software Overview](https://drive.google.com/file/d/1Ys4D_8QAEs-zxo7Nz9mY-811vaJh23UN/view?usp=drive_link)
+![Software Overview](https://drive.google.com/file/d/1Ys4D_8QAEs-zxo7Nz9mY-811vaJh23UN/view)
